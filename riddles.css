@@ -8,9 +8,12 @@
 
 body {
   /* center the article in the viewport */
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
   min-height: 100vh;
-  justify-content: center;
+  justify-content: center;       /* <-- centers grid columns */
+  max-width: 1200px;              /* <-- controls overall width */
+  margin: 0 auto;     
   align-items: center;
   /* include an off-white background */
   background: #130208;
@@ -20,7 +23,7 @@ body {
 
 article {
   /* limit the width of the article container */
-  width: 350px;
+  width: 500px;
   /* display the contents in a column */
   display: flex;
   flex-direction: column;
@@ -42,7 +45,8 @@ article div {
 
 article div p {
   color: #d53c6a;
-  font-weight: 400;
+  font-weight: 500;
+  font-size: 1.5rem;
   font-style: italic;
   margin: 1rem 0 3rem;
   font-family: "Noticia Text", serif;
