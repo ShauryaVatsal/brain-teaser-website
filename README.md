@@ -1,2 +1,2 @@
 # brain-teaser-website
-google.com
+www.google.com
